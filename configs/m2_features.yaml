@@ -1,0 +1,61 @@
+# Milestone 2: Native Windows Genomic Feature Engineering Configuration
+milestone: "M2"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+inputs:
+  curated_genomes_parquet: "data/processed/curated_genomes_qc.parquet"
+  curated_phenotypes_parquet: "data/processed/curated_amr_phenotypes.parquet"
+
+card:
+  download_url: "https://card.mcmaster.ca/latest/data"
+  archive_path: "data/external/card/card-data.tar.bz2"
+  extract_dir: "data/external/card/extracted"
+  blast_db_dir: "data/external/card/blastdb"
+  homolog_fasta_name: "nucleotide_fasta_protein_homolog_model.fasta"
+  variant_fasta_name: "nucleotide_fasta_protein_variant_model.fasta"
+  aro_index_name: "aro_index.tsv"
+  snps_file_name: "snps.txt"
+  card_json_name: "card.json"
+  # Pinned metadata populated/verified by src/m2_setup_card_and_blast.py
+  pinned_version: "4.0.2"
+  archive_sha256: "94b89501fc26daafbe65e4151c17a8b007dc1272c4f8201737e44e44cdd4c065"
+
+blast:
+  ftp_latest_url: "https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/"
+  tools_dir: "tools/blast"
+  pinned_version: "2.17.0+"
+  archive_sha256: "ccde8788641e8f4137536aaadedfeac2f3599dbbc6166e701b5d89d19fa79038"
+  threads_per_worker: 2
+  batch_workers: 4
+  genomes_per_batch: 100
+
+amr_alignment_filter:
+  min_pident: 90.0
+  min_subject_coverage_pct: 80.0
+  max_evalue: 1.0e-10
+  min_bitscore: 100.0
+  overlap_jaccard_threshold: 0.50
+  # Guardrail: protein_homolog_model uses homology presence; protein_variant_model
+  # requires exact resistance-conferring SNP verification against CARD snps.txt.
+  include_homolog_model: true
+  include_verified_variant_snps: true
+  min_feature_prevalence_count: 5
+
+kmers:
+  k: 6
+  normalization: "relative_frequency"
+  min_doc_freq: 0.01
+  max_doc_freq: 1.00
+  workers: 8
+
+outputs:
+  setup_manifest_json: "data/interim/m2_setup_manifest.json"
+  card_aro_metadata_parquet: "data/processed/card_aro_metadata.parquet"
+  amr_hits_audit_parquet: "data/interim/m2_card_blast_hits_filtered.parquet"
+  variant_snps_audit_parquet: "data/interim/m2_card_variant_snps_audit.parquet"
+  features_amr_genes_parquet: "data/processed/features_amr_genes.parquet"
+  features_kmers_parquet: "data/processed/features_kmers.parquet"
+  setup_log_path: "data/interim/m2_setup.log"
+  amr_extract_log_path: "data/interim/m2_extract_amr.log"
+  kmer_extract_log_path: "data/interim/m2_extract_kmers.log"
+  report_path: "reports/m2_features_report.md"

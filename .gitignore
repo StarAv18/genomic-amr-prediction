@@ -1,0 +1,17 @@
+# Local Python & Test Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large External Databases, Binaries & Raw FASTA Sequences
+tools/
+data/external/
+data/raw/assemblies/
+*.tmp
+
+# Persisted ML Model Binaries
+models/
+
+# Personal Learning Files (Local Disk Only)
+learning/
+reports/COMPLETE_PROJECT_GUIDE.md

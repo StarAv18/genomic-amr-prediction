@@ -1,0 +1,39 @@
+# Milestone 5: Explainability, Calibration & Error Analysis Configuration
+milestone: "M5"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+inputs:
+  curated_genomes_parquet: "data/processed/curated_genomes_qc.parquet"
+  curated_phenotypes_parquet: "data/processed/curated_amr_phenotypes.parquet"
+  intermediate_phenotypes_parquet: "data/interim/m1_intermediate_phenotypes.parquet"
+  card_aro_metadata_parquet: "data/processed/card_aro_metadata.parquet"
+  features_amr_parquet: "data/processed/features_amr_genes.parquet"
+  features_kmers_parquet: "data/processed/features_kmers.parquet"
+  lineage_clusters_parquet: "data/processed/genome_lineage_clusters.parquet"
+  dataset_splits_parquet: "data/processed/dataset_splits.parquet"
+  m4_summary_json: "data/interim/m4_model_comparison_summary.json"
+  m4_results_parquet: "data/interim/m4_model_comparison_results.parquet"
+
+analysis:
+  antibiotics:
+    - "ceftriaxone"
+    - "ciprofloxacin"
+    - "gentamicin"
+    - "meropenem"
+  random_state: 42
+  n_bootstrap: 1000
+  n_calibration_bins: 10
+  top_k_shap: 12
+  confounding_comparison:
+    antibiotic: "ciprofloxacin"
+    clean_model_path: "models/m4/ciprofloxacin__amr_genes__logreg_l2__lineage_grouped.joblib"
+    confounded_model_path: "models/m4/ciprofloxacin__combined__xgboost__lineage_grouped.joblib"
+
+outputs:
+  summary_json: "data/interim/m5_interpretation_summary.json"
+  log_path: "data/interim/m5_interpretation.log"
+  fig_shap_top: "reports/figures/m5_shap_top_features.png"
+  fig_kmer_confound: "reports/figures/m5_kmer_confounding_shap.png"
+  fig_calibration: "reports/figures/m5_calibration_curves.png"
+  fig_intermediate: "reports/figures/m5_intermediate_probabilities.png"
+  report_path: "reports/m5_interpretation_report.md"

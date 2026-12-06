@@ -1,0 +1,9 @@
+2026-12-06 21:01:14,855 [INFO] ceftriaxone [lineage_grouped]: train=978 (R=775, S=203), test=260 (R=209, S=51), shared_lg=0, seen_mlst_pct=0.0%
+2026-12-06 21:01:14,898 [INFO] ceftriaxone [random_baseline_split]: train=990 (R=787, S=203), test=248 (R=197, S=51), shared_lg=35, seen_mlst_pct=80.5%
+2026-12-06 21:01:15,120 [INFO] ciprofloxacin [lineage_grouped]: train=1438 (R=1036, S=402), test=334 (R=234, S=100), shared_lg=0, seen_mlst_pct=0.0%
+2026-12-06 21:01:15,142 [INFO] ciprofloxacin [random_baseline_split]: train=1417 (R=1016, S=401), test=355 (R=254, S=101), shared_lg=65, seen_mlst_pct=84.8%
+2026-12-06 21:01:15,450 [INFO] gentamicin [lineage_grouped]: train=1525 (R=619, S=906), test=373 (R=153, S=220), shared_lg=0, seen_mlst_pct=0.0%
+2026-12-06 21:01:15,469 [INFO] gentamicin [random_baseline_split]: train=1518 (R=617, S=901), test=380 (R=155, S=225), shared_lg=72, seen_mlst_pct=83.5%
+2026-12-06 21:01:15,602 [INFO] meropenem [lineage_grouped]: train=1419 (R=657, S=762), test=351 (R=161, S=190), shared_lg=0, seen_mlst_pct=0.0%
+2026-12-06 21:01:15,620 [INFO] meropenem [random_baseline_split]: train=1416 (R=654, S=762), test=354 (R=164, S=190), shared_lg=73, seen_mlst_pct=86.7%
+2026-12-06 21:01:15,682 [INFO] Saved dataset_splits.parquet and leakage audit to data\interim\m3_split_leakage_audit.json

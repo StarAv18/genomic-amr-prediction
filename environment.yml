@@ -1,0 +1,29 @@
+name: project01-lineage-amr
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.12.10
+  - pip=25.0.1
+  - numpy=2.2.3
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - pyarrow=19.0.1
+  - scikit-learn=1.6.1
+  - xgboost=2.1.4
+  - lightgbm=4.6.0
+  - shap=0.47.0
+  - matplotlib=3.10.1
+  - seaborn=0.13.2
+  - biopython=1.85
+  - pyyaml=6.0.2
+  - requests=2.32.3
+  - pytest=8.3.5
+  # Bioinformatics CLI tools for Linux / WSL2 execution (M1-M2+)
+  - ncbi-datasets-cli=16.43.0
+  - ncbi-amrfinderplus=4.0.19
+  - mash=2.3
+  - mlst=2.23.0
+  # Note: BV-BRC CLI (p3-*) is distributed as a Linux distribution package / container
+  # or queried directly via the BV-BRC Data REST API (https://www.bv-brc.org/api/).

@@ -1,0 +1,182 @@
+{
+  "milestone": "M4",
+  "generated_utc": "2026-12-06T19:38:22Z",
+  "total_experiments": 48,
+  "results_parquet_sha256": "e24c26d3167eac3c0498b449f1926d0333dcb3546835b8064343c74dba032788",
+  "best_overall_per_drug": {
+    "ceftriaxone": {
+      "representation": "amr_genes",
+      "model_family": "random_forest",
+      "cv_auroc_mean": 0.9713,
+      "mcc": 0.9133,
+      "auroc": 0.9972,
+      "auprc": 0.9993,
+      "brier_score": 0.021,
+      "model_path": "models\\m4\\ceftriaxone__amr_genes__random_forest__lineage_grouped.joblib"
+    },
+    "ciprofloxacin": {
+      "representation": "amr_genes",
+      "model_family": "logreg_l2",
+      "cv_auroc_mean": 0.9222,
+      "mcc": 0.9283,
+      "auroc": 0.9849,
+      "auprc": 0.9918,
+      "brier_score": 0.0478,
+      "model_path": "models\\m4\\ciprofloxacin__amr_genes__logreg_l2__lineage_grouped.joblib"
+    },
+    "gentamicin": {
+      "representation": "amr_genes",
+      "model_family": "random_forest",
+      "cv_auroc_mean": 0.9006,
+      "mcc": 0.6292,
+      "auroc": 0.8976,
+      "auprc": 0.8159,
+      "brier_score": 0.1315,
+      "model_path": "models\\m4\\gentamicin__amr_genes__random_forest__lineage_grouped.joblib"
+    },
+    "meropenem": {
+      "representation": "amr_genes",
+      "model_family": "xgboost",
+      "cv_auroc_mean": 0.9391,
+      "mcc": 0.7766,
+      "auroc": 0.9427,
+      "auprc": 0.9261,
+      "brier_score": 0.0882,
+      "model_path": "models\\m4\\meropenem__amr_genes__xgboost__lineage_grouped.joblib"
+    }
+  },
+  "representation_leakage_gaps": [
+    {
+      "antibiotic": "ceftriaxone",
+      "representation": "amr_genes",
+      "model_family": "random_forest",
+      "lineage_mcc": 0.9133,
+      "random_mcc": 0.913,
+      "mcc_gap": -0.0003,
+      "lineage_auroc": 0.9972,
+      "random_auroc": 0.9896,
+      "auroc_gap": -0.0076
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "representation": "kmers_6",
+      "model_family": "logreg_l2",
+      "lineage_mcc": 0.8486,
+      "random_mcc": 0.8384,
+      "mcc_gap": -0.0102,
+      "lineage_auroc": 0.9815,
+      "random_auroc": 0.9655,
+      "auroc_gap": -0.016
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "representation": "combined",
+      "model_family": "xgboost",
+      "lineage_mcc": 0.9171,
+      "random_mcc": 0.8194,
+      "mcc_gap": -0.0977,
+      "lineage_auroc": 0.9928,
+      "random_auroc": 0.9807,
+      "auroc_gap": -0.0121
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "representation": "amr_genes",
+      "model_family": "logreg_l2",
+      "lineage_mcc": 0.9283,
+      "random_mcc": 0.817,
+      "mcc_gap": -0.1113,
+      "lineage_auroc": 0.9849,
+      "random_auroc": 0.9757,
+      "auroc_gap": -0.0092
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "representation": "kmers_6",
+      "model_family": "logreg_l2",
+      "lineage_mcc": 0.8037,
+      "random_mcc": 0.8138,
+      "mcc_gap": 0.0101,
+      "lineage_auroc": 0.9614,
+      "random_auroc": 0.9681,
+      "auroc_gap": 0.0067
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "representation": "combined",
+      "model_family": "xgboost",
+      "lineage_mcc": 0.5544,
+      "random_mcc": 0.8488,
+      "mcc_gap": 0.2944,
+      "lineage_auroc": 0.9403,
+      "random_auroc": 0.9793,
+      "auroc_gap": 0.039
+    },
+    {
+      "antibiotic": "gentamicin",
+      "representation": "amr_genes",
+      "model_family": "random_forest",
+      "lineage_mcc": 0.6292,
+      "random_mcc": 0.7645,
+      "mcc_gap": 0.1353,
+      "lineage_auroc": 0.8976,
+      "random_auroc": 0.9543,
+      "auroc_gap": 0.0567
+    },
+    {
+      "antibiotic": "gentamicin",
+      "representation": "kmers_6",
+      "model_family": "logreg_l2",
+      "lineage_mcc": 0.5366,
+      "random_mcc": 0.6878,
+      "mcc_gap": 0.1512,
+      "lineage_auroc": 0.861,
+      "random_auroc": 0.9176,
+      "auroc_gap": 0.0566
+    },
+    {
+      "antibiotic": "gentamicin",
+      "representation": "combined",
+      "model_family": "xgboost",
+      "lineage_mcc": 0.5937,
+      "random_mcc": 0.8086,
+      "mcc_gap": 0.2149,
+      "lineage_auroc": 0.896,
+      "random_auroc": 0.9498,
+      "auroc_gap": 0.0538
+    },
+    {
+      "antibiotic": "meropenem",
+      "representation": "amr_genes",
+      "model_family": "xgboost",
+      "lineage_mcc": 0.7766,
+      "random_mcc": 0.8808,
+      "mcc_gap": 0.1042,
+      "lineage_auroc": 0.9427,
+      "random_auroc": 0.9627,
+      "auroc_gap": 0.02
+    },
+    {
+      "antibiotic": "meropenem",
+      "representation": "kmers_6",
+      "model_family": "logreg_l2",
+      "lineage_mcc": 0.7534,
+      "random_mcc": 0.8133,
+      "mcc_gap": 0.0599,
+      "lineage_auroc": 0.9253,
+      "random_auroc": 0.9549,
+      "auroc_gap": 0.0296
+    },
+    {
+      "antibiotic": "meropenem",
+      "representation": "combined",
+      "model_family": "xgboost",
+      "lineage_mcc": 0.6825,
+      "random_mcc": 0.8638,
+      "mcc_gap": 0.1813,
+      "lineage_auroc": 0.9157,
+      "random_auroc": 0.9661,
+      "auroc_gap": 0.0504
+    }
+  ]
+}

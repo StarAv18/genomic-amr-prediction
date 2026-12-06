@@ -1,0 +1,52 @@
+# Milestone 0: Feasibility & Protocol Configuration
+milestone: "M0"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+organism:
+  species_name: "Klebsiella pneumoniae"
+  taxon_id: 573
+
+antibiotic_panel:
+  - "ciprofloxacin"
+  - "meropenem"
+  - "ceftriaxone"
+  - "gentamicin"
+
+data_source:
+  provider: "BV-BRC"
+  api_base_url: "https://www.bv-brc.org/api"
+  amr_endpoint: "genome_amr"
+  genome_endpoint: "genome"
+  page_size: 2500
+  timeout_seconds: 60
+  max_retries: 3
+
+provenance_filter:
+  # Strictly require measured laboratory AST/antibiogram evidence.
+  # Exclude computational predictions (e.g., "Computational Method", "AMR Gene").
+  allowed_evidence_values:
+    - "Laboratory Method"
+  excluded_typing_methods:
+    - "Computational Prediction"
+  phenotype_normalization:
+    "resistant": "R"
+    "susceptible": "S"
+    "intermediate": "I"
+    "nonsusceptible": "I"
+    "non-susceptible": "I"
+    "susceptible-dose dependent": "I"
+  intermediate_policy: "exclude_from_primary_binary_retain_for_audit_and_sensitivity"
+
+acceptance_gate:
+  # Minimum thresholds per antibiotic to justify lineage-grouped splitting in M1+
+  min_measured_isolates_per_drug: 500
+  min_minority_class_isolates_per_drug: 100
+  min_drugs_passing_gate: 3
+  min_lineage_metadata_coverage_pct: 50.0
+
+outputs:
+  raw_amr_parquet: "data/raw/m0_bvbrc_klebsiella_amr_audit.parquet"
+  raw_genome_parquet: "data/raw/m0_bvbrc_klebsiella_genomes_audit.parquet"
+  audit_summary_json: "data/interim/m0_feasibility_summary.json"
+  audit_log_path: "data/interim/m0_audit_command.log"
+  report_path: "reports/m0_feasibility_report.md"

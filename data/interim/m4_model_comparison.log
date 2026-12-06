@@ -1,0 +1,49 @@
+2026-12-06 21:16:39,354 [INFO] ceftriaxone | amr_genes | logreg_l2     | lineage_grouped | CV_AUC=0.9668±0.0197 | MCC=0.9386 | AUROC=0.9982 | AUPRC=0.9996 | Brier=0.0168
+2026-12-06 21:17:57,830 [INFO] ceftriaxone | amr_genes | random_forest | lineage_grouped | CV_AUC=0.9713±0.0163 | MCC=0.9133 | AUROC=0.9972 | AUPRC=0.9993 | Brier=0.0210
+2026-12-06 21:18:12,736 [INFO] ceftriaxone | amr_genes | xgboost       | lineage_grouped | CV_AUC=0.9690±0.0198 | MCC=0.9632 | AUROC=0.9989 | AUPRC=0.9997 | Brier=0.0118
+2026-12-06 21:18:21,518 [INFO] ceftriaxone | kmers_6   | logreg_l2     | lineage_grouped | CV_AUC=0.9370±0.0241 | MCC=0.8486 | AUROC=0.9815 | AUPRC=0.9952 | Brier=0.0541
+2026-12-06 21:19:56,887 [INFO] ceftriaxone | kmers_6   | random_forest | lineage_grouped | CV_AUC=0.8560±0.0769 | MCC=0.4979 | AUROC=0.8524 | AUPRC=0.9481 | Brier=0.1612
+2026-12-06 21:48:30,692 [INFO] ceftriaxone | kmers_6   | xgboost       | lineage_grouped | CV_AUC=0.8909±0.0804 | MCC=0.4505 | AUROC=0.8601 | AUPRC=0.9586 | Brier=0.1971
+2026-12-06 21:49:03,866 [INFO] ceftriaxone | combined  | logreg_l2     | lineage_grouped | CV_AUC=0.9434±0.0217 | MCC=0.8693 | AUROC=0.9849 | AUPRC=0.9961 | Brier=0.0486
+2026-12-06 21:52:46,568 [INFO] ceftriaxone | combined  | random_forest | lineage_grouped | CV_AUC=0.9151±0.0268 | MCC=0.8228 | AUROC=0.9320 | AUPRC=0.9725 | Brier=0.1095
+2026-12-06 22:08:11,285 [INFO] ceftriaxone | combined  | xgboost       | lineage_grouped | CV_AUC=0.9608±0.0173 | MCC=0.9171 | AUROC=0.9928 | AUPRC=0.9984 | Brier=0.0290
+2026-12-06 22:08:12,565 [INFO] ciprofloxacin | amr_genes | logreg_l2     | lineage_grouped | CV_AUC=0.9222±0.0294 | MCC=0.9283 | AUROC=0.9849 | AUPRC=0.9918 | Brier=0.0478
+2026-12-06 22:08:48,500 [INFO] ciprofloxacin | amr_genes | random_forest | lineage_grouped | CV_AUC=0.9156±0.0370 | MCC=0.9149 | AUROC=0.9650 | AUPRC=0.9739 | Brier=0.0873
+2026-12-06 22:08:58,497 [INFO] ciprofloxacin | amr_genes | xgboost       | lineage_grouped | CV_AUC=0.9213±0.0445 | MCC=0.9082 | AUROC=0.9848 | AUPRC=0.9908 | Brier=0.0382
+2026-12-06 22:09:09,407 [INFO] ciprofloxacin | kmers_6   | logreg_l2     | lineage_grouped | CV_AUC=0.8978±0.0665 | MCC=0.8037 | AUROC=0.9614 | AUPRC=0.9593 | Brier=0.0856
+2026-12-06 22:10:55,362 [INFO] ciprofloxacin | kmers_6   | random_forest | lineage_grouped | CV_AUC=0.8531±0.0945 | MCC=0.2713 | AUROC=0.7655 | AUPRC=0.8312 | Brier=0.2252
+2026-12-06 22:26:17,444 [INFO] ciprofloxacin | kmers_6   | xgboost       | lineage_grouped | CV_AUC=0.8739±0.0938 | MCC=0.4682 | AUROC=0.9339 | AUPRC=0.9495 | Brier=0.2028
+2026-12-06 22:26:28,433 [INFO] ciprofloxacin | combined  | logreg_l2     | lineage_grouped | CV_AUC=0.9015±0.0644 | MCC=0.7921 | AUROC=0.9601 | AUPRC=0.9557 | Brier=0.0877
+2026-12-06 22:28:10,993 [INFO] ciprofloxacin | combined  | random_forest | lineage_grouped | CV_AUC=0.8799±0.0814 | MCC=0.2780 | AUROC=0.8203 | AUPRC=0.8714 | Brier=0.2144
+2026-12-06 22:43:34,272 [INFO] ciprofloxacin | combined  | xgboost       | lineage_grouped | CV_AUC=0.9126±0.0545 | MCC=0.5544 | AUROC=0.9403 | AUPRC=0.9618 | Brier=0.1692
+2026-12-06 22:43:35,607 [INFO] gentamicin | amr_genes | logreg_l2     | lineage_grouped | CV_AUC=0.8867±0.0562 | MCC=0.6125 | AUROC=0.8837 | AUPRC=0.8151 | Brier=0.1365
+2026-12-06 22:44:07,713 [INFO] gentamicin | amr_genes | random_forest | lineage_grouped | CV_AUC=0.9006±0.0466 | MCC=0.6292 | AUROC=0.8976 | AUPRC=0.8159 | Brier=0.1315
+2026-12-06 22:44:16,869 [INFO] gentamicin | amr_genes | xgboost       | lineage_grouped | CV_AUC=0.8914±0.0657 | MCC=0.6486 | AUROC=0.8933 | AUPRC=0.8146 | Brier=0.1288
+2026-12-06 22:44:28,107 [INFO] gentamicin | kmers_6   | logreg_l2     | lineage_grouped | CV_AUC=0.8067±0.0667 | MCC=0.5366 | AUROC=0.8610 | AUPRC=0.7341 | Brier=0.1481
+2026-12-06 22:46:22,936 [INFO] gentamicin | kmers_6   | random_forest | lineage_grouped | CV_AUC=0.6766±0.1013 | MCC=0.4337 | AUROC=0.8335 | AUPRC=0.6971 | Brier=0.1768
+2026-12-06 23:06:11,807 [INFO] gentamicin | kmers_6   | xgboost       | lineage_grouped | CV_AUC=0.7516±0.0924 | MCC=0.5719 | AUROC=0.8412 | AUPRC=0.7332 | Brier=0.1601
+2026-12-06 23:06:27,904 [INFO] gentamicin | combined  | logreg_l2     | lineage_grouped | CV_AUC=0.8182±0.0651 | MCC=0.5487 | AUROC=0.8658 | AUPRC=0.7429 | Brier=0.1447
+2026-12-06 23:08:25,223 [INFO] gentamicin | combined  | random_forest | lineage_grouped | CV_AUC=0.7849±0.0999 | MCC=0.5925 | AUROC=0.8615 | AUPRC=0.7127 | Brier=0.1617
+2026-12-06 23:28:30,716 [INFO] gentamicin | combined  | xgboost       | lineage_grouped | CV_AUC=0.8870±0.0483 | MCC=0.5937 | AUROC=0.8960 | AUPRC=0.8286 | Brier=0.1324
+2026-12-06 23:28:31,735 [INFO] meropenem | amr_genes | logreg_l2     | lineage_grouped | CV_AUC=0.9294±0.0371 | MCC=0.7655 | AUROC=0.9362 | AUPRC=0.9234 | Brier=0.0859
+2026-12-06 23:29:09,364 [INFO] meropenem | amr_genes | random_forest | lineage_grouped | CV_AUC=0.9326±0.0363 | MCC=0.7715 | AUROC=0.9447 | AUPRC=0.9429 | Brier=0.0986
+2026-12-06 23:29:19,102 [INFO] meropenem | amr_genes | xgboost       | lineage_grouped | CV_AUC=0.9391±0.0263 | MCC=0.7766 | AUROC=0.9427 | AUPRC=0.9261 | Brier=0.0882
+2026-12-06 23:29:28,822 [INFO] meropenem | kmers_6   | logreg_l2     | lineage_grouped | CV_AUC=0.8864±0.0595 | MCC=0.7534 | AUROC=0.9253 | AUPRC=0.8829 | Brier=0.1063
+2026-12-06 23:31:20,897 [INFO] meropenem | kmers_6   | random_forest | lineage_grouped | CV_AUC=0.8166±0.0479 | MCC=0.4765 | AUROC=0.8566 | AUPRC=0.8178 | Brier=0.1729
+2026-12-06 23:48:23,522 [INFO] meropenem | kmers_6   | xgboost       | lineage_grouped | CV_AUC=0.8577±0.0266 | MCC=0.5749 | AUROC=0.8817 | AUPRC=0.8319 | Brier=0.1408
+2026-12-06 23:48:33,224 [INFO] meropenem | combined  | logreg_l2     | lineage_grouped | CV_AUC=0.8904±0.0573 | MCC=0.7593 | AUROC=0.9277 | AUPRC=0.8859 | Brier=0.1036
+2026-12-06 23:50:20,513 [INFO] meropenem | combined  | random_forest | lineage_grouped | CV_AUC=0.8476±0.0270 | MCC=0.4560 | AUROC=0.8607 | AUPRC=0.8192 | Brier=0.1711
+2026-12-07 00:06:43,594 [INFO] meropenem | combined  | xgboost       | lineage_grouped | CV_AUC=0.9169±0.0402 | MCC=0.6825 | AUROC=0.9157 | AUPRC=0.8789 | Brier=0.1278
+2026-12-07 00:07:09,889 [INFO] ceftriaxone | amr_genes | random_forest | random_baseline | CV_AUC=0.9741±0.0102 | MCC=0.9130 | AUROC=0.9896 | AUPRC=0.9973
+2026-12-07 00:07:15,479 [INFO] ceftriaxone | kmers_6   | logreg_l2     | random_baseline | CV_AUC=0.9607±0.0140 | MCC=0.8384 | AUROC=0.9655 | AUPRC=0.9893
+2026-12-07 00:17:08,237 [INFO] ceftriaxone | combined  | xgboost       | random_baseline | CV_AUC=0.9705±0.0125 | MCC=0.8194 | AUROC=0.9807 | AUPRC=0.9952
+2026-12-07 00:17:09,149 [INFO] ciprofloxacin | amr_genes | logreg_l2     | random_baseline | CV_AUC=0.9591±0.0173 | MCC=0.8170 | AUROC=0.9757 | AUPRC=0.9906
+2026-12-07 00:17:16,897 [INFO] ciprofloxacin | kmers_6   | logreg_l2     | random_baseline | CV_AUC=0.9555±0.0193 | MCC=0.8138 | AUROC=0.9681 | AUPRC=0.9874
+2026-12-07 00:31:38,815 [INFO] ciprofloxacin | combined  | xgboost       | random_baseline | CV_AUC=0.9654±0.0186 | MCC=0.8488 | AUROC=0.9793 | AUPRC=0.9921
+2026-12-07 00:32:08,595 [INFO] gentamicin | amr_genes | random_forest | random_baseline | CV_AUC=0.9298±0.0140 | MCC=0.7645 | AUROC=0.9543 | AUPRC=0.9382
+2026-12-07 00:32:21,031 [INFO] gentamicin | kmers_6   | logreg_l2     | random_baseline | CV_AUC=0.9007±0.0107 | MCC=0.6878 | AUROC=0.9176 | AUPRC=0.8645
+2026-12-07 00:50:58,386 [INFO] gentamicin | combined  | xgboost       | random_baseline | CV_AUC=0.9361±0.0095 | MCC=0.8086 | AUROC=0.9498 | AUPRC=0.9239
+2026-12-07 00:51:07,102 [INFO] meropenem | amr_genes | xgboost       | random_baseline | CV_AUC=0.9690±0.0108 | MCC=0.8808 | AUROC=0.9627 | AUPRC=0.9580
+2026-12-07 00:51:15,980 [INFO] meropenem | kmers_6   | logreg_l2     | random_baseline | CV_AUC=0.9506±0.0079 | MCC=0.8133 | AUROC=0.9549 | AUPRC=0.9524
+2026-12-07 01:08:22,840 [INFO] meropenem | combined  | xgboost       | random_baseline | CV_AUC=0.9639±0.0081 | MCC=0.8638 | AUROC=0.9661 | AUPRC=0.9671
+2026-12-07 01:08:24,860 [INFO] M4 model comparison complete (48 total runs). Report saved to reports\m4_model_comparison_report.md

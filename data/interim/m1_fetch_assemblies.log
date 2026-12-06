@@ -1,0 +1,13 @@
+2026-12-06 00:51:05,026 [INFO] Lineage-stratified subsampling applied: {"applied": true, "input_genomes": 6808, "selected_genomes": 2000, "max_genomes": 2000, "stratify_by": ["mlst"], "random_seed": 42, "n_strata_input": 805, "n_strata_selected": 388}
+2026-12-06 00:51:05,233 [INFO] Starting download & Biopython QC for 2000 curated representative genomes (590 already cached, workers=12)...
+2026-12-06 00:51:31,389 [INFO] Progress: 200/2000 genomes processed (seq_qc_pass=200, download_failed=0)
+2026-12-06 00:51:56,391 [INFO] Progress: 400/2000 genomes processed (seq_qc_pass=400, download_failed=0)
+2026-12-06 00:52:45,385 [INFO] Progress: 600/2000 genomes processed (seq_qc_pass=600, download_failed=0)
+2026-12-06 01:00:54,087 [INFO] Progress: 800/2000 genomes processed (seq_qc_pass=800, download_failed=0)
+2026-12-06 01:08:43,324 [INFO] Progress: 1000/2000 genomes processed (seq_qc_pass=1000, download_failed=0)
+2026-12-06 01:17:04,619 [INFO] Progress: 1200/2000 genomes processed (seq_qc_pass=1200, download_failed=0)
+2026-12-06 01:24:48,496 [INFO] Progress: 1400/2000 genomes processed (seq_qc_pass=1400, download_failed=0)
+2026-12-06 01:32:37,643 [INFO] Progress: 1600/2000 genomes processed (seq_qc_pass=1600, download_failed=0)
+2026-12-06 01:40:05,438 [INFO] Progress: 1800/2000 genomes processed (seq_qc_pass=1800, download_failed=0)
+2026-12-06 01:47:41,635 [INFO] Progress: 2000/2000 genomes processed (seq_qc_pass=2000, download_failed=0)
+2026-12-06 01:47:41,808 [INFO] Milestone 1 fetch & QC complete: {"subsampling": {"applied": true, "input_genomes": 6808, "selected_genomes": 2000, "max_genomes": 2000, "stratify_by": ["mlst"], "random_seed": 42, "n_strata_input": 805, "n_strata_selected": 388}, "attempted_genomes": 2000, "download_failed": 0, "sequence_qc_passed": 2000, "sequence_qc_failed": 0, "final_binary_phenotype_rows": 6678, "curated_genomes_sha256": "92a8ea85600bf92349172e223dfdf36fa1363125f5589e7132adf8ec2ad8b82a", "curated_phenotypes_sha256": "d3d44024b46964f50542d818554f64f50f6bbfe7e1a239e466c4e8ef6b84b2ff"}

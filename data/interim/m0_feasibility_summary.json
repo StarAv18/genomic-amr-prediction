@@ -1,0 +1,259 @@
+{
+  "milestone": "M0",
+  "generated_utc": "2026-12-05T11:38:28Z",
+  "organism": {
+    "species_name": "Klebsiella pneumoniae",
+    "taxon_id": 573
+  },
+  "data_source": "BV-BRC",
+  "provenance": {
+    "total_raw_records": 288191,
+    "measured_records": 32623,
+    "excluded_records": 255568,
+    "evidence_counts": {
+      "Computational Method": 251017,
+      "Laboratory Method": 32623,
+      "<missing>": 4551
+    },
+    "typing_method_counts_raw": {
+      "<missing>": 253781,
+      "Broth dilution": 18613,
+      "MIC": 7062,
+      "Disk diffusion": 2654,
+      "Computational Prediction": 2103,
+      "Vitek 2 Compact": 1312,
+      "VITEK2": 1159,
+      "Agar dilution": 494,
+      "beckman_coulter": 418,
+      "thermo_scientific_sensititre": 209,
+      "measurement_unit_mm": 177,
+      "broth_microplate_dilution": 122,
+      "VITEK": 78,
+      "sigma-aldrich": 6,
+      "hi_media": 3
+    },
+    "excluded_reasons": {
+      "evidence_not_laboratory_method": 255568,
+      "excluded_typing_method": 0,
+      "non_empty_computational_method": 0
+    }
+  },
+  "grouping": {
+    "unique_genomes_in_measured_ast": 9218,
+    "unique_isolates_in_measured_ast": 9209,
+    "biosample_backed_records": 32093,
+    "genome_id_fallback_records": 530
+  },
+  "per_antibiotic": [
+    {
+      "antibiotic": "ciprofloxacin",
+      "measured_records": 8701,
+      "unique_genomes": 7405,
+      "unique_isolates": 7396,
+      "multi_record_isolates": 1241,
+      "resistant_R": 4326,
+      "susceptible_S": 1792,
+      "intermediate_I": 161,
+      "conflict": 0,
+      "other_or_missing": 1117,
+      "clean_binary_RS": 6118,
+      "resistant_pct_of_RS": 70.71,
+      "minority_class_support": 1792,
+      "mic_available_pct": 64.1,
+      "top_testing_standards": {
+        "CLSI": 4713,
+        "EUCAST": 1620,
+        "<missing>": 1572,
+        "clsi": 471,
+        "eucast": 209
+      },
+      "top_typing_methods": {
+        "Broth dilution": 3956,
+        "MIC": 1594,
+        "<missing>": 1021,
+        "Disk diffusion": 912,
+        "Vitek 2 Compact": 328
+      },
+      "passes_drug_gate": true
+    },
+    {
+      "antibiotic": "meropenem",
+      "measured_records": 9618,
+      "unique_genomes": 8595,
+      "unique_isolates": 8586,
+      "multi_record_isolates": 1029,
+      "resistant_R": 2755,
+      "susceptible_S": 3338,
+      "intermediate_I": 223,
+      "conflict": 1,
+      "other_or_missing": 2269,
+      "clean_binary_RS": 6093,
+      "resistant_pct_of_RS": 45.22,
+      "minority_class_support": 2755,
+      "mic_available_pct": 69.04,
+      "top_testing_standards": {
+        "CLSI": 5898,
+        "<missing>": 1701,
+        "EUCAST": 1541,
+        "clsi": 471,
+        "EUCAST,CLSI": 4
+      },
+      "top_typing_methods": {
+        "Broth dilution": 5744,
+        "MIC": 1658,
+        "<missing>": 688,
+        "Disk diffusion": 656,
+        "Vitek 2 Compact": 328
+      },
+      "passes_drug_gate": true
+    },
+    {
+      "antibiotic": "ceftriaxone",
+      "measured_records": 5503,
+      "unique_genomes": 4677,
+      "unique_isolates": 4668,
+      "multi_record_isolates": 835,
+      "resistant_R": 3342,
+      "susceptible_S": 962,
+      "intermediate_I": 72,
+      "conflict": 0,
+      "other_or_missing": 292,
+      "clean_binary_RS": 4304,
+      "resistant_pct_of_RS": 77.65,
+      "minority_class_support": 962,
+      "mic_available_pct": 69.13,
+      "top_testing_standards": {
+        "CLSI": 3823,
+        "<missing>": 1015,
+        "clsi": 471,
+        "EUCAST": 194
+      },
+      "top_typing_methods": {
+        "Broth dilution": 3548,
+        "MIC": 1094,
+        "Vitek 2 Compact": 327,
+        "VITEK2": 293,
+        "Disk diffusion": 219
+      },
+      "passes_drug_gate": true
+    },
+    {
+      "antibiotic": "gentamicin",
+      "measured_records": 8801,
+      "unique_genomes": 7497,
+      "unique_isolates": 7488,
+      "multi_record_isolates": 1247,
+      "resistant_R": 2660,
+      "susceptible_S": 3908,
+      "intermediate_I": 212,
+      "conflict": 2,
+      "other_or_missing": 706,
+      "clean_binary_RS": 6568,
+      "resistant_pct_of_RS": 40.5,
+      "minority_class_support": 2660,
+      "mic_available_pct": 62.33,
+      "top_testing_standards": {
+        "CLSI": 4751,
+        "EUCAST": 1763,
+        "<missing>": 1541,
+        "clsi": 471,
+        "eucast": 209
+      },
+      "top_typing_methods": {
+        "Broth dilution": 4099,
+        "MIC": 1624,
+        "<missing>": 1015,
+        "Disk diffusion": 817,
+        "Vitek 2 Compact": 329
+      },
+      "passes_drug_gate": true
+    }
+  ],
+  "lineage_metadata": {
+    "total_ast_genomes": 9218,
+    "field_coverage_pct": {
+      "biosample_accession": 97.96,
+      "bioproject_accession": 96.92,
+      "assembly_accession": 28.52,
+      "strain": 96.56,
+      "mlst": 98.77,
+      "genome_status": 100.0,
+      "contigs": 100.0,
+      "genome_length": 100.0,
+      "checkm_completeness": 100.0,
+      "checkm_contamination": 100.0,
+      "isolation_country": 99.39,
+      "collection_year": 61.54
+    },
+    "top_mlst": {
+      "MLST.klebsiella.258": 1106,
+      "MLST.klebsiella.307": 801,
+      "MLST.klebsiella.11": 567,
+      "MLST.klebsiella.15": 526,
+      "MLST.klebsiella.147": 351,
+      "MLST.klebsiella.512": 330,
+      "MLST.klebsiella.101": 239,
+      "MLST.klebsiella.2096": 231,
+      "MLST.klebsiella.16": 212,
+      "MLST.klebsiella.14": 198
+    },
+    "genome_status_counts": {
+      "WGS": 9121,
+      "Complete": 90,
+      "Deprecated": 7
+    },
+    "quality_summary": {
+      "contigs": {
+        "count": 9218,
+        "median": 93.0,
+        "p10": 52.0,
+        "p90": 168.0
+      },
+      "genome_length": {
+        "count": 9218,
+        "median": 5551562.5,
+        "p10": 5349853.9,
+        "p90": 5779125.5
+      },
+      "checkm_completeness": {
+        "count": 9218,
+        "median": 100.0,
+        "p10": 99.78,
+        "p90": 100.0
+      },
+      "checkm_contamination": {
+        "count": 9218,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.3
+      }
+    }
+  },
+  "acceptance_gate": {
+    "gate_passed": true,
+    "passing_drugs": [
+      "ciprofloxacin",
+      "meropenem",
+      "ceftriaxone",
+      "gentamicin"
+    ],
+    "n_passing_drugs": 4,
+    "biosample_coverage_pct": 97.96,
+    "mlst_coverage_pct": 98.77,
+    "reasons": [
+      "4/4 antibiotics meet clean binary support (>= 500 R+S isolates and >= 100 minority-class isolates): ciprofloxacin, meropenem, ceftriaxone, gentamicin.",
+      "Isolate-level grouping coverage via biosample_accession is 97.96% (threshold >= 50.0%).",
+      "Metadata MLST coverage is 98.77%, and M1 will still verify clusters with whole-genome Mash/PopPUNK sequence clustering prior to splitting."
+    ]
+  },
+  "artifacts": {
+    "raw_amr_parquet": {
+      "path": "data\\raw\\m0_bvbrc_klebsiella_amr_audit.parquet",
+      "sha256": "aff241977731fcdccf542c6b029f2a1974cc1b5d73fc6cef7a902166a22816b1"
+    },
+    "raw_genome_parquet": {
+      "path": "data\\raw\\m0_bvbrc_klebsiella_genomes_audit.parquet",
+      "sha256": "852ad1b6f4ac3f3ab00c8e3482315efaae244e9b5da5488be2238f1720379392"
+    }
+  }
+}

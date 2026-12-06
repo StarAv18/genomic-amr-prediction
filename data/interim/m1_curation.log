@@ -1,0 +1,7 @@
+2026-12-05 17:18:47,133 [INFO] Loading raw M0 parquets: data\raw\m0_bvbrc_klebsiella_amr_audit.parquet, data\raw\m0_bvbrc_klebsiella_genomes_audit.parquet
+2026-12-05 17:18:47,539 [INFO] Stage 1 (Provenance): 288191 raw -> 32623 Laboratory Method records (255568 excluded).
+2026-12-05 17:18:47,624 [INFO] Stage 2 (OTHER_OR_MISSING audit): 8737 records lack categorical R/S/I ({'<empty_string>': 4838, '<NaN/None>': 3899}); excluded without inference.
+2026-12-05 17:18:47,642 [INFO] Stage 2b (Explicit R/S/I filter): 23886 categorical R/S/I records across 6912 unique genomes.
+2026-12-05 17:18:47,863 [INFO] Stage 3 (Genome Metadata QC): 6912 candidate genomes -> 6816 passed, 96 failed ({'excluded_status_deprecated': 1, 'checkm_completeness_below_threshold': 22, 'checkm_contamination_above_threshold': 53, 'contigs_above_threshold': 64, 'genome_length_out_of_range': 27}).
+2026-12-05 17:20:35,562 [INFO] Stage 4 (Isolate Resolution): 22719 clean binary R/S pairs, 662 I pairs, 3 conflicts, 6808 representative genomes for download.
+2026-12-05 17:20:35,841 [INFO] Saved curated phenotypes and attrition summary to data\interim\m1_phenotype_attrition.json

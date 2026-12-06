@@ -1,0 +1,46 @@
+{
+  "milestone": "M2",
+  "generated_utc": "2026-12-05T20:26:41Z",
+  "card": {
+    "version": "4.0.2",
+    "archive_path": "data\\external\\card\\card-data.tar.bz2",
+    "archive_sha256": "94b89501fc26daafbe65e4151c17a8b007dc1272c4f8201737e44e44cdd4c065",
+    "extract_dir": "data\\external\\card\\extracted",
+    "homolog_db_prefix": "data\\external\\card\\blastdb\\card_protein_homolog",
+    "variant_db_prefix": "data\\external\\card\\blastdb\\card_protein_variant",
+    "homolog_sequences": 6059,
+    "variant_sequences": 239,
+    "aro_metadata_rows": 6298,
+    "aro_metadata_sha256": "f5842a283f715df97bff1cb5a1820e3037c6ba1e51450a66621c9e0406181f9a",
+    "extracted_files": [
+      "CARD-Download-README.txt",
+      "PMID.tsv",
+      "aro_categories.tsv",
+      "aro_categories_index.tsv",
+      "aro_index.tsv",
+      "card.json",
+      "nucleotide_fasta_protein_homolog_model.fasta",
+      "nucleotide_fasta_protein_knockout_model.fasta",
+      "nucleotide_fasta_protein_overexpression_model.fasta",
+      "nucleotide_fasta_protein_variant_model.fasta",
+      "nucleotide_fasta_rRNA_gene_variant_model.fasta",
+      "protein_fasta_protein_homolog_model.fasta",
+      "protein_fasta_protein_knockout_model.fasta",
+      "protein_fasta_protein_overexpression_model.fasta",
+      "protein_fasta_protein_variant_model.fasta",
+      "shortname_antibiotics.tsv",
+      "shortname_pathogens.tsv",
+      "snps.txt"
+    ]
+  },
+  "blast": {
+    "bin_dir": "tools\\blast\\ncbi-blast-2.17.0+\\bin",
+    "blastn_exe": "tools\\blast\\ncbi-blast-2.17.0+\\bin\\blastn.exe",
+    "makeblastdb_exe": "tools\\blast\\ncbi-blast-2.17.0+\\bin\\makeblastdb.exe",
+    "blastn_version_output": "blastn: 2.17.0+\n Package: blast 2.17.0, build Jul  1 2025 08:57:20",
+    "makeblastdb_version_output": "makeblastdb: 2.17.0+\n Package: blast 2.17.0, build Jul  1 2025 08:57:20",
+    "pinned_version": "2.17.0+",
+    "archive_path": "tools\\blast\\ncbi-blast-2.17.0+-x64-win64.tar.gz",
+    "archive_sha256": "ccde8788641e8f4137536aaadedfeac2f3599dbbc6166e701b5d89d19fa79038"
+  }
+}

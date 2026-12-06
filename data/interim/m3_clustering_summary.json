@@ -1,0 +1,88 @@
+{
+  "milestone": "M3",
+  "generated_utc": "2026-12-06T15:30:51Z",
+  "n_genomes": 2000,
+  "kmer_size": 21,
+  "sketch_size": 1000,
+  "linkage_method": "average",
+  "chosen_mash_threshold": 0.001,
+  "max_allowed_cluster_size": 500,
+  "n_sequence_clusters": 1158,
+  "n_lineage_groups": 389,
+  "largest_sequence_cluster_size": 59,
+  "largest_lineage_group_size": 341,
+  "largest_lineage_group_pct": 17.05,
+  "singleton_lineage_groups": 261,
+  "missing_mlst_genomes_total": 23,
+  "missing_mlst_assigned_to_multigenome_lineage": 5,
+  "top_10_lineage_groups": {
+    "LG_0072": 341,
+    "LG_0068": 229,
+    "LG_0006": 217,
+    "LG_0095": 106,
+    "LG_0000": 97,
+    "LG_0054": 53,
+    "LG_0005": 47,
+    "LG_0038": 33,
+    "LG_0019": 27,
+    "LG_0013": 25
+  },
+  "threshold_calibration_sweep": [
+    {
+      "threshold": 0.001,
+      "linkage_method": "average",
+      "n_sequence_clusters": 1158,
+      "largest_sequence_cluster": 59,
+      "n_lineage_groups": 389,
+      "largest_lineage_group": 341,
+      "largest_lineage_group_pct": 17.05,
+      "passes_giant_component_guard": true,
+      "st258_st512_united": true
+    },
+    {
+      "threshold": 0.002,
+      "linkage_method": "average",
+      "n_sequence_clusters": 888,
+      "largest_sequence_cluster": 167,
+      "n_lineage_groups": 381,
+      "largest_lineage_group": 610,
+      "largest_lineage_group_pct": 30.5,
+      "passes_giant_component_guard": false,
+      "st258_st512_united": true
+    },
+    {
+      "threshold": 0.003,
+      "linkage_method": "average",
+      "n_sequence_clusters": 701,
+      "largest_sequence_cluster": 238,
+      "n_lineage_groups": 372,
+      "largest_lineage_group": 632,
+      "largest_lineage_group_pct": 31.6,
+      "passes_giant_component_guard": false,
+      "st258_st512_united": true
+    },
+    {
+      "threshold": 0.004,
+      "linkage_method": "average",
+      "n_sequence_clusters": 555,
+      "largest_sequence_cluster": 247,
+      "n_lineage_groups": 354,
+      "largest_lineage_group": 667,
+      "largest_lineage_group_pct": 33.35,
+      "passes_giant_component_guard": false,
+      "st258_st512_united": true
+    },
+    {
+      "threshold": 0.005,
+      "linkage_method": "average",
+      "n_sequence_clusters": 442,
+      "largest_sequence_cluster": 344,
+      "n_lineage_groups": 327,
+      "largest_lineage_group": 671,
+      "largest_lineage_group_pct": 33.55,
+      "passes_giant_component_guard": false,
+      "st258_st512_united": true
+    }
+  ],
+  "lineage_clusters_sha256": "6512c3c8c54a9378e6efe9dcb56298918daedcaf25aa83b84461f6ac407ae740"
+}

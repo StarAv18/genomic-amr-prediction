@@ -1,0 +1,57 @@
+# Milestone 3: Lineage Clustering, Leakage-Resistant Splits & Baseline Models
+milestone: "M3"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+inputs:
+  curated_genomes_parquet: "data/processed/curated_genomes_qc.parquet"
+  curated_phenotypes_parquet: "data/processed/curated_amr_phenotypes.parquet"
+  features_amr_parquet: "data/processed/features_amr_genes.parquet"
+
+clustering:
+  kmer_size: 21
+  sketch_size: 1000
+  linkage_method: "average"
+  mash_distance_threshold: 0.001
+  candidate_thresholds:
+    - 0.001
+    - 0.002
+    - 0.003
+    - 0.004
+    - 0.005
+  max_largest_cluster_fraction: 0.25
+  unite_shared_mlst: true
+  workers: 4
+
+splits:
+  antibiotics:
+    - "ceftriaxone"
+    - "ciprofloxacin"
+    - "gentamicin"
+    - "meropenem"
+  random_state: 42
+  test_size_fraction: 0.20
+  n_cv_splits: 5
+
+baselines:
+  c_grid:
+    - 0.01
+    - 0.1
+    - 1.0
+    - 10.0
+  class_weight_grid:
+    - null
+    - "balanced"
+  cv_scoring: "roc_auc"
+  max_iter: 2000
+
+outputs:
+  sketches_cache_npz: "data/interim/m3_minhash_sketches.npz"
+  lineage_clusters_parquet: "data/processed/genome_lineage_clusters.parquet"
+  clustering_summary_json: "data/interim/m3_clustering_summary.json"
+  dataset_splits_parquet: "data/processed/dataset_splits.parquet"
+  leakage_audit_json: "data/interim/m3_split_leakage_audit.json"
+  baseline_metrics_json: "data/interim/m3_baseline_metrics.json"
+  clustering_log_path: "data/interim/m3_clustering.log"
+  splits_log_path: "data/interim/m3_build_splits.log"
+  baselines_log_path: "data/interim/m3_train_baselines.log"
+  report_path: "reports/m3_baselines_report.md"

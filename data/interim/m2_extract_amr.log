@@ -1,0 +1,10 @@
+2026-12-06 01:59:44,532 [INFO] Running blastn across 2000 genomes in 20 batches (workers=4, threads/worker=2)...
+2026-12-06 02:06:32,320 [INFO] Homolog BLAST batches completed: 5/20
+2026-12-06 02:11:02,960 [INFO] Homolog BLAST batches completed: 10/20
+2026-12-06 02:15:18,685 [INFO] Homolog BLAST batches completed: 15/20
+2026-12-06 02:19:30,383 [INFO] Homolog BLAST batches completed: 20/20
+2026-12-06 02:19:30,401 [INFO] Filtered non-overlapping homolog hits: 41080
+2026-12-06 02:19:31,820 [INFO] Running variant-model BLAST & codon SNP verification across 20 batches...
+2026-12-06 02:34:37,533 [INFO] Verified resistance-conferring SNP calls: 1659
+2026-12-06 02:34:37,597 [INFO] AMR feature extraction complete: {"n_genomes": 2000, "pre_prevalence_filter_features": 331, "final_features": 0, "homolog_features": 0, "verified_variant_snp_features": 0, "matrix_sparsity_pct": 100.0, "mean_active_features_per_genome": 0.0, "features_amr_sha256": "6cb7b27a928b3d166f6c690aae6c61814daf62dffa9f551c5e4e81b3063e24cd"}
+2026-12-06 02:35:38,027 [INFO] AMR feature extraction complete: {"n_genomes": 2000, "pre_prevalence_filter_features": 331, "final_features": 177, "homolog_features": 168, "verified_variant_snp_features": 9, "matrix_sparsity_pct": 88.02, "mean_active_features_per_genome": 21.2, "features_amr_sha256": "5a384365094cebfeed86ea78433089322e5bd10e5209473ed042ed5a222db51b"}

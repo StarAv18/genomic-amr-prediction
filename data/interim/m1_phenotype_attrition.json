@@ -1,0 +1,175 @@
+{
+  "milestone": "M1",
+  "generated_utc": "2026-12-05T11:50:35Z",
+  "stage_1_provenance": {
+    "total_raw_records": 288191,
+    "measured_records": 32623,
+    "excluded_records": 255568,
+    "evidence_counts": {
+      "Computational Method": 251017,
+      "Laboratory Method": 32623,
+      "<missing>": 4551
+    },
+    "typing_method_counts_raw": {
+      "<missing>": 253781,
+      "Broth dilution": 18613,
+      "MIC": 7062,
+      "Disk diffusion": 2654,
+      "Computational Prediction": 2103,
+      "Vitek 2 Compact": 1312,
+      "VITEK2": 1159,
+      "Agar dilution": 494,
+      "beckman_coulter": 418,
+      "thermo_scientific_sensititre": 209,
+      "measurement_unit_mm": 177,
+      "broth_microplate_dilution": 122,
+      "VITEK": 78,
+      "sigma-aldrich": 6,
+      "hi_media": 3
+    },
+    "excluded_reasons": {
+      "evidence_not_laboratory_method": 255568,
+      "excluded_typing_method": 0,
+      "non_empty_computational_method": 0
+    }
+  },
+  "stage_2_other_or_missing_audit": {
+    "total_other_or_missing_records": 8737,
+    "unique_genomes": 4163,
+    "raw_value_breakdown": {
+      "<empty_string>": 4838,
+      "<NaN/None>": 3899
+    },
+    "by_antibiotic": {
+      "ceftriaxone": {
+        "total_records": 1107,
+        "unique_genomes": 1107,
+        "raw_buckets": {
+          "<empty_string>": 818,
+          "<NaN/None>": 289
+        },
+        "with_mic_measurement": 1107,
+        "without_mic_measurement": 0
+      },
+      "ciprofloxacin": {
+        "total_records": 2401,
+        "unique_genomes": 2339,
+        "raw_buckets": {
+          "<empty_string>": 1394,
+          "<NaN/None>": 1007
+        },
+        "with_mic_measurement": 2401,
+        "without_mic_measurement": 0
+      },
+      "gentamicin": {
+        "total_records": 1996,
+        "unique_genomes": 1933,
+        "raw_buckets": {
+          "<empty_string>": 1406,
+          "<NaN/None>": 590
+        },
+        "with_mic_measurement": 1996,
+        "without_mic_measurement": 0
+      },
+      "meropenem": {
+        "total_records": 3233,
+        "unique_genomes": 3200,
+        "raw_buckets": {
+          "<NaN/None>": 2013,
+          "<empty_string>": 1220
+        },
+        "with_mic_measurement": 3233,
+        "without_mic_measurement": 0
+      }
+    },
+    "with_mic_measurement": 8737,
+    "with_mic_and_testing_standard": 5823,
+    "without_mic_measurement": 0,
+    "policy_note": "Excluded from primary R/S/I labels; MIC values were NOT computationally converted to S/I/R because breakpoints depend on testing standard and edition year."
+  },
+  "stage_2b_valid_categorical_rsi": {
+    "records": 23886,
+    "unique_genomes": 6912
+  },
+  "stage_3_genome_metadata_qc": {
+    "input_genomes": 6912,
+    "passed_genomes": 6816,
+    "failed_genomes": 96,
+    "individual_failure_flags": {
+      "excluded_status_deprecated": 1,
+      "checkm_completeness_below_threshold": 22,
+      "checkm_contamination_above_threshold": 53,
+      "contigs_above_threshold": 64,
+      "genome_length_out_of_range": 27
+    }
+  },
+  "stage_4_isolate_resolution": {
+    "records_after_genome_qc": 23512,
+    "unique_qc_genomes_with_valid_ast": 6816,
+    "selected_representative_genomes_for_download": 6808,
+    "duplicate_genomes_collapsed_by_biosample": 8,
+    "total_clean_binary_isolate_drug_pairs": 22719,
+    "total_intermediate_isolate_drug_pairs": 662,
+    "total_conflict_isolate_drug_pairs": 3,
+    "per_antibiotic": {
+      "ceftriaxone": {
+        "clean_binary_isolates": 4216,
+        "resistant_R": 3279,
+        "susceptible_S": 937,
+        "resistant_pct": 77.78,
+        "intermediate_I_isolates": 71,
+        "conflict_isolates_excluded": 0,
+        "deduplicated_multi_record_isolates": 19
+      },
+      "ciprofloxacin": {
+        "clean_binary_isolates": 6025,
+        "resistant_R": 4263,
+        "susceptible_S": 1762,
+        "resistant_pct": 70.76,
+        "intermediate_I_isolates": 159,
+        "conflict_isolates_excluded": 0,
+        "deduplicated_multi_record_isolates": 20
+      },
+      "gentamicin": {
+        "clean_binary_isolates": 6476,
+        "resistant_R": 2624,
+        "susceptible_S": 3852,
+        "resistant_pct": 40.52,
+        "intermediate_I_isolates": 210,
+        "conflict_isolates_excluded": 2,
+        "deduplicated_multi_record_isolates": 20
+      },
+      "meropenem": {
+        "clean_binary_isolates": 6002,
+        "resistant_R": 2736,
+        "susceptible_S": 3266,
+        "resistant_pct": 45.58,
+        "intermediate_I_isolates": 222,
+        "conflict_isolates_excluded": 1,
+        "deduplicated_multi_record_isolates": 66
+      }
+    }
+  },
+  "artifacts": {
+    "curated_phenotypes_parquet": {
+      "path": "data\\processed\\curated_amr_phenotypes.parquet",
+      "sha256": "e18ef087a84ea0b1332cf204074420ef06c2fef20fc8992c7cf418c84c5d749c"
+    },
+    "intermediate_phenotypes_parquet": {
+      "path": "data\\interim\\m1_intermediate_phenotypes.parquet",
+      "sha256": "0e6471d3ed0d18896b334b30d1cc2060030a3c219926526323317add5cfa31f4"
+    },
+    "conflict_phenotypes_parquet": {
+      "path": "data\\interim\\m1_conflict_phenotypes.parquet",
+      "sha256": "ba7f16a0a4af27d27b412f6f6404cb7aa415c4fccd00d27d5edac021fadf2544"
+    },
+    "other_missing_audit_parquet": {
+      "path": "data\\interim\\m1_other_missing_phenotypes.parquet",
+      "sha256": "a132c15a2307c4ea1b5b551a6dd69835971000738bcba5c34a730fe633be948f"
+    },
+    "curated_genomes_pre_download_parquet": {
+      "path": "data\\interim\\m1_genomes_qc_pre_download.parquet",
+      "sha256": "36586796476f577e24c2fabe95026c103c23e503324710dceaf31bc41edba462"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+2026-12-05 17:01:01,003 [INFO] Starting M0 feasibility audit for Klebsiella pneumoniae (taxon_id=573), panel=['ciprofloxacin', 'meropenem', 'ceftriaxone', 'gentamicin']
+2026-12-05 17:01:04,604 [INFO] BV-BRC genome_amr query drug=ciprofloxacin expected_total=84170
+2026-12-05 17:02:40,986 [INFO] BV-BRC genome_amr query drug=meropenem expected_total=85132
+2026-12-05 17:04:22,560 [INFO] BV-BRC genome_amr query drug=ceftriaxone expected_total=50504
+2026-12-05 17:05:36,741 [INFO] BV-BRC genome_amr query drug=gentamicin expected_total=68385
+2026-12-05 17:07:02,995 [INFO] Retrieved 288191 total raw genome_amr rows.
+2026-12-05 17:07:03,325 [INFO] Provenance filter: kept 32623 measured AST rows, excluded 255568 non-measured rows.
+2026-12-05 17:07:03,331 [INFO] Fetching genome metadata for 9218 unique genome_ids...
+2026-12-05 17:07:04,576 [INFO] Fetched genome metadata batch 1-150 of 9218 (cumulative rows=150)
+2026-12-05 17:07:16,704 [INFO] Fetched genome metadata batch 1501-1650 of 9218 (cumulative rows=1650)
+2026-12-05 17:07:28,317 [INFO] Fetched genome metadata batch 3001-3150 of 9218 (cumulative rows=3150)
+2026-12-05 17:07:40,004 [INFO] Fetched genome metadata batch 4501-4650 of 9218 (cumulative rows=4650)
+2026-12-05 17:07:51,498 [INFO] Fetched genome metadata batch 6001-6150 of 9218 (cumulative rows=6150)
+2026-12-05 17:08:03,004 [INFO] Fetched genome metadata batch 7501-7650 of 9218 (cumulative rows=7650)
+2026-12-05 17:08:14,301 [INFO] Fetched genome metadata batch 9001-9150 of 9218 (cumulative rows=9150)
+2026-12-05 17:08:15,326 [INFO] Fetched genome metadata batch 9151-9218 of 9218 (cumulative rows=9218)
+2026-12-05 17:08:15,371 [INFO] Retrieved metadata for 9218 genomes.
+2026-12-05 17:08:28,266 [INFO] M0 Feasibility Report written to reports\m0_feasibility_report.md (gate_passed=True)

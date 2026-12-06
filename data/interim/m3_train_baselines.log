@@ -1,0 +1,9 @@
+2026-12-06 21:01:21,341 [INFO] ceftriaxone [lineage_grouped] LogReg L2: AUROC=0.9982, AUPRC=0.9996, MCC=0.9386, MacroF1=0.9693, BalAcc=0.9658, Brier=0.0168
+2026-12-06 21:01:21,948 [INFO] ceftriaxone [random_baseline_split] LogReg L2: AUROC=0.9899, AUPRC=0.9975, MCC=0.8786, MacroF1=0.9392, BalAcc=0.9456, Brier=0.0332
+2026-12-06 21:01:23,164 [INFO] ciprofloxacin [lineage_grouped] LogReg L2: AUROC=0.9868, AUPRC=0.9933, MCC=0.9026, MacroF1=0.9509, BalAcc=0.9586, Brier=0.0679
+2026-12-06 21:01:24,015 [INFO] ciprofloxacin [random_baseline_split] LogReg L2: AUROC=0.9757, AUPRC=0.9906, MCC=0.8170, MacroF1=0.9078, BalAcc=0.8981, Brier=0.0528
+2026-12-06 21:01:25,225 [INFO] gentamicin [lineage_grouped] LogReg L2: AUROC=0.8837, AUPRC=0.8151, MCC=0.6125, MacroF1=0.8039, BalAcc=0.8105, Brier=0.1365
+2026-12-06 21:01:26,578 [INFO] gentamicin [random_baseline_split] LogReg L2: AUROC=0.9578, AUPRC=0.9305, MCC=0.7592, MacroF1=0.8794, BalAcc=0.8771, Brier=0.0795
+2026-12-06 21:01:27,306 [INFO] meropenem [lineage_grouped] LogReg L2: AUROC=0.9362, AUPRC=0.9234, MCC=0.7655, MacroF1=0.8815, BalAcc=0.8793, Brier=0.0859
+2026-12-06 21:01:28,193 [INFO] meropenem [random_baseline_split] LogReg L2: AUROC=0.9534, AUPRC=0.9396, MCC=0.8355, MacroF1=0.9174, BalAcc=0.9162, Brier=0.0652
+2026-12-06 21:01:28,205 [INFO] M3 baseline report written to reports\m3_baselines_report.md

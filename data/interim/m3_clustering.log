@@ -1,0 +1,14 @@
+2026-12-06 20:08:36,592 [INFO] Computing canonical k=21 bottom-1000 MinHash sketches across 2000 genomes (workers=4)...
+2026-12-06 20:16:13,729 [INFO] MinHash sketch progress: 200/2000 genomes
+2026-12-06 20:21:22,024 [INFO] MinHash sketch progress: 400/2000 genomes
+2026-12-06 20:25:53,612 [INFO] MinHash sketch progress: 600/2000 genomes
+2026-12-06 20:30:34,011 [INFO] MinHash sketch progress: 800/2000 genomes
+2026-12-06 20:35:52,328 [INFO] MinHash sketch progress: 1000/2000 genomes
+2026-12-06 20:40:50,876 [INFO] MinHash sketch progress: 1200/2000 genomes
+2026-12-06 20:44:56,845 [INFO] MinHash sketch progress: 1400/2000 genomes
+2026-12-06 20:51:09,982 [INFO] MinHash sketch progress: 1600/2000 genomes
+2026-12-06 20:56:19,112 [INFO] MinHash sketch progress: 1800/2000 genomes
+2026-12-06 21:00:45,693 [INFO] MinHash sketch progress: 2000/2000 genomes
+2026-12-06 21:00:46,459 [INFO] Saved MinHash sketches cache to data\interim\m3_minhash_sketches.npz
+2026-12-06 21:00:46,460 [INFO] Computing 2000x2000 pairwise Mash distance matrix...
+2026-12-06 21:00:51,666 [INFO] Lineage clustering complete (method=average, thr=0.0010): {"n_sequence_clusters": 1158, "n_lineage_groups": 389, "largest_lineage_group_size": 341, "largest_lineage_group_pct": 17.05}

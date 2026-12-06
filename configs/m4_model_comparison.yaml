@@ -1,0 +1,57 @@
+# Milestone 4: Multi-Representation & Model Family Comparison Configuration
+milestone: "M4"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+inputs:
+  dataset_splits_parquet: "data/processed/dataset_splits.parquet"
+  features_amr_parquet: "data/processed/features_amr_genes.parquet"
+  features_kmers_parquet: "data/processed/features_kmers.parquet"
+
+experiment:
+  antibiotics:
+    - "ceftriaxone"
+    - "ciprofloxacin"
+    - "gentamicin"
+    - "meropenem"
+  representations:
+    - "amr_genes"
+    - "kmers_6"
+    - "combined"
+  model_families:
+    - "logreg_l2"
+    - "random_forest"
+    - "xgboost"
+  primary_split_scheme: "lineage_grouped"
+  comparison_split_scheme: "random_baseline_split"
+  random_state: 42
+  cv_scoring: "roc_auc"
+
+# Equal 8-candidate inner-CV tuning budget per model family
+tuning_grids:
+  logreg_l2:
+    C: [0.01, 0.1, 1.0, 10.0]
+    class_weight: [null, "balanced"]
+    max_iter: 2000
+  random_forest:
+    n_estimators: 300
+    max_depth: [12, null]
+    min_samples_leaf: [1, 3]
+    class_weight: [null, "balanced_subsample"]
+    n_jobs: -1
+  xgboost:
+    n_estimators: 300
+    learning_rate: [0.05, 0.1]
+    max_depth: [3, 6]
+    scale_pos_weight_mode: ["unit", "balanced"]
+    subsample: 0.8
+    colsample_bytree: 0.8
+    n_jobs: 4
+
+outputs:
+  models_dir: "models/m4"
+  results_parquet: "data/interim/m4_model_comparison_results.parquet"
+  summary_json: "data/interim/m4_model_comparison_summary.json"
+  log_path: "data/interim/m4_model_comparison.log"
+  fig_mcc_auprc: "reports/figures/m4_mcc_auprc_comparison.png"
+  fig_lineage_gap: "reports/figures/m4_lineage_vs_random_gap.png"
+  report_path: "reports/m4_model_comparison_report.md"

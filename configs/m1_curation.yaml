@@ -1,0 +1,76 @@
+# Milestone 1: Phenotype Curation, Assembly Acquisition & Sequence QC Configuration
+milestone: "M1"
+project_name: "Project 01: Lineage-Aware and Explainable ML for Genomic Prediction of AMR"
+
+inputs:
+  raw_amr_parquet: "data/raw/m0_bvbrc_klebsiella_amr_audit.parquet"
+  raw_genome_parquet: "data/raw/m0_bvbrc_klebsiella_genomes_audit.parquet"
+
+antibiotic_panel:
+  - "ciprofloxacin"
+  - "meropenem"
+  - "ceftriaxone"
+  - "gentamicin"
+
+provenance_filter:
+  allowed_evidence_values:
+    - "Laboratory Method"
+  excluded_typing_methods:
+    - "Computational Prediction"
+  phenotype_normalization:
+    "resistant": "R"
+    "susceptible": "S"
+    "intermediate": "I"
+    "nonsusceptible": "I"
+    "non-susceptible": "I"
+    "susceptible-dose dependent": "I"
+
+genome_metadata_qc:
+  exclude_genome_statuses:
+    - "Deprecated"
+  min_checkm_completeness: 95.0
+  max_checkm_contamination: 5.0
+  max_contigs: 500
+  min_genome_length: 4500000
+  max_genome_length: 6800000
+
+sequence_qc:
+  min_contigs: 1
+  max_contigs: 500
+  min_genome_length: 4500000
+  max_genome_length: 6800000
+  min_n50: 20000
+  max_ambiguous_n_frac: 0.02
+  min_gc_pct: 54.0
+  max_gc_pct: 60.0
+
+assembly_download:
+  ftp_base_url: "https://ftp.bv-brc.org/genomes"
+  api_base_url: "https://www.bv-brc.org/api"
+  assemblies_dir: "data/raw/assemblies"
+  max_workers: 12
+  timeout_seconds: 60
+  max_retries: 3
+  request_delay_seconds: 0.02
+
+subsampling:
+  enabled: true
+  max_genomes: 2000
+  stratify_by:
+    - "mlst"
+  random_seed: 42
+
+outputs:
+  curated_phenotypes_parquet: "data/processed/curated_amr_phenotypes.parquet"
+  intermediate_phenotypes_parquet: "data/interim/m1_intermediate_phenotypes.parquet"
+  conflict_phenotypes_parquet: "data/interim/m1_conflict_phenotypes.parquet"
+  other_missing_audit_parquet: "data/interim/m1_other_missing_phenotypes.parquet"
+  curated_genomes_pre_download_parquet: "data/interim/m1_genomes_qc_pre_download.parquet"
+  pre_cap_phenotypes_parquet: "data/interim/m1_phenotypes_full_pre_cap.parquet"
+  stratified_genomes_parquet: "data/interim/m1_genomes_stratified_2000.parquet"
+  assembly_manifest_parquet: "data/interim/m1_assembly_manifest.parquet"
+  curated_genomes_qc_parquet: "data/processed/curated_genomes_qc.parquet"
+  phenotype_attrition_json: "data/interim/m1_phenotype_attrition.json"
+  curation_log_path: "data/interim/m1_curation.log"
+  fetch_log_path: "data/interim/m1_fetch_assemblies.log"
+  report_path: "reports/m1_curation_report.md"

@@ -1,0 +1,8 @@
+2026-12-06 02:06:46,868 [INFO] Extracting canonical 6-mers (2080 features) across 2000 genomes (workers=8)...
+2026-12-06 02:11:03,743 [INFO] k-mer extraction progress: 400/2000 genomes
+2026-12-06 02:14:54,768 [INFO] k-mer extraction progress: 800/2000 genomes
+2026-12-06 02:18:32,981 [INFO] k-mer extraction progress: 1200/2000 genomes
+2026-12-06 02:22:07,596 [INFO] k-mer extraction progress: 1600/2000 genomes
+2026-12-06 02:25:36,937 [INFO] k-mer extraction progress: 2000/2000 genomes
+2026-12-06 02:25:37,160 [INFO] Document-frequency filter [0.01, 1.0]: 2080 -> 2080 canonical 6-mers
+2026-12-06 02:25:40,574 [INFO] k-mer extraction complete: {"n_genomes": 2000, "k": 6, "canonical_kmers_total": 2080, "canonical_kmers_kept": 2080, "features_kmers_sha256": "0851fed223f5f0c51041bb023c42a359932a396406fc9a3fb5380dbbefaa6b73"}
